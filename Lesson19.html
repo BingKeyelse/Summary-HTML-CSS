@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTMl id and class</title>
+    <link rel="stylesheet" href="./Lesson19_style.css"> 
+    <!-- Đây là cách nhúng style css vào -->
+
+    <!-- <script src="./Lesson19_java.js"></script> -->
+    <!-- Script không phụ thuộc vào vào Dom thì nên để trên này. Ví dụ gg analytics -->
+
+    <!-- <script src="./Lesson19_java.js" defer></script> -->
+    <!-- defer: Script sẽ được tải song song với HTML, nhưng sẽ thực thi sau khi toàn bộ HTML
+    đã được tải và phân tích. Phù hợp cho các script cần giữ thứ tự và phụ thuộc vào DOM -->
+
+    <!-- <script src="./Lesson19_java.js" async></script> -->
+    <!-- async: Script được tải song song với HMTL, nhưng sẽ thực thi ngày sau khi tải xong ( có thể làm gián đoạn)
+    quá trình tải HTML . Phù hợp cho các script đọc lập không phụ thuộc vào thứ tự -->
+</head>
+<body>
+    <div id="id-1" class="class-1 class-1-1" style= "color: green;">
+        Content 1
+    </div>
+
+    <div class="group-class" > Content 2</div>
+    <div class="group-class" > Content 3</div>
+    <div class="group-class" > Content 4</div>
+    <div class="group-class" > Content 5</div>
+    <div class="group-class" > Content 6</div>
+    <div class="group-class" > Content 7</div>
+
+    <script src="./Lesson19_java.js"></script>
+    <!-- Có thể đặt thẻ script ở cuối trước mỗi thẻ đóng body để đảm bảo rằng trình duyệt đã render xong rồ -->
+
+</body>
+</html>
